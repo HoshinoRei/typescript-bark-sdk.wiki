@@ -1,4 +1,4 @@
-# bark-sdk
+# @hoshinorei/bark-sdk
 
 ## Table of contents
 
