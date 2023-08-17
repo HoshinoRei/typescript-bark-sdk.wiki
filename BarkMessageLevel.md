@@ -18,7 +18,7 @@ The levels of Bark message
 
 #### Defined in
 
-[src/model/enumeration/BarkMessageLevel.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/enumeration/BarkMessageLevel.ts#L5)
+[src/model/enumeration/BarkMessageLevel.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/enumeration/BarkMessageLevel.ts#L5)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[src/model/enumeration/BarkMessageLevel.ts:7](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/enumeration/BarkMessageLevel.ts#L7)
+[src/model/enumeration/BarkMessageLevel.ts:7](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/enumeration/BarkMessageLevel.ts#L7)
 
 ___
 
@@ -38,4 +38,4 @@ ___
 
 #### Defined in
 
-[src/model/enumeration/BarkMessageLevel.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/enumeration/BarkMessageLevel.ts#L6)
+[src/model/enumeration/BarkMessageLevel.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/enumeration/BarkMessageLevel.ts#L6)

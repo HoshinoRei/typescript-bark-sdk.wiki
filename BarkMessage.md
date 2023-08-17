@@ -29,7 +29,7 @@ badge
 
 #### Defined in
 
-[src/model/request/BarkMessage.ts:20](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/request/BarkMessage.ts#L20)
+[src/model/request/BarkMessage.ts:20](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/request/BarkMessage.ts#L20)
 
 ___
 
@@ -41,7 +41,7 @@ body
 
 #### Defined in
 
-[src/model/request/BarkMessage.ts:21](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/request/BarkMessage.ts#L21)
+[src/model/request/BarkMessage.ts:21](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/request/BarkMessage.ts#L21)
 
 ___
 
@@ -53,7 +53,7 @@ category
 
 #### Defined in
 
-[src/model/request/BarkMessage.ts:22](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/request/BarkMessage.ts#L22)
+[src/model/request/BarkMessage.ts:22](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/request/BarkMessage.ts#L22)
 
 ___
 
@@ -65,7 +65,7 @@ copy
 
 #### Defined in
 
-[src/model/request/BarkMessage.ts:23](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/request/BarkMessage.ts#L23)
+[src/model/request/BarkMessage.ts:23](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/request/BarkMessage.ts#L23)
 
 ___
 
@@ -77,7 +77,7 @@ device key
 
 #### Defined in
 
-[src/model/request/BarkMessage.ts:24](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/request/BarkMessage.ts#L24)
+[src/model/request/BarkMessage.ts:24](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/request/BarkMessage.ts#L24)
 
 ___
 
@@ -89,7 +89,7 @@ group
 
 #### Defined in
 
-[src/model/request/BarkMessage.ts:25](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/request/BarkMessage.ts#L25)
+[src/model/request/BarkMessage.ts:25](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/request/BarkMessage.ts#L25)
 
 ___
 
@@ -101,7 +101,7 @@ icon
 
 #### Defined in
 
-[src/model/request/BarkMessage.ts:26](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/request/BarkMessage.ts#L26)
+[src/model/request/BarkMessage.ts:26](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/request/BarkMessage.ts#L26)
 
 ___
 
@@ -113,7 +113,7 @@ is message archived
 
 #### Defined in
 
-[src/model/request/BarkMessage.ts:27](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/request/BarkMessage.ts#L27)
+[src/model/request/BarkMessage.ts:27](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/request/BarkMessage.ts#L27)
 
 ___
 
@@ -125,7 +125,7 @@ level
 
 #### Defined in
 
-[src/model/request/BarkMessage.ts:28](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/request/BarkMessage.ts#L28)
+[src/model/request/BarkMessage.ts:28](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/request/BarkMessage.ts#L28)
 
 ___
 
@@ -137,7 +137,7 @@ sound
 
 #### Defined in
 
-[src/model/request/BarkMessage.ts:29](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/request/BarkMessage.ts#L29)
+[src/model/request/BarkMessage.ts:29](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/request/BarkMessage.ts#L29)
 
 ___
 
@@ -149,7 +149,7 @@ title
 
 #### Defined in
 
-[src/model/request/BarkMessage.ts:30](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/request/BarkMessage.ts#L30)
+[src/model/request/BarkMessage.ts:30](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/request/BarkMessage.ts#L30)
 
 ___
 
@@ -161,4 +161,4 @@ URL
 
 #### Defined in
 
-[src/model/request/BarkMessage.ts:31](https://github.com/HoshinoRei/typescript-bark-sdk/blob/897c855/src/model/request/BarkMessage.ts#L31)
+[src/model/request/BarkMessage.ts:31](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8b16416/src/model/request/BarkMessage.ts#L31)
