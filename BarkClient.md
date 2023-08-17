@@ -27,7 +27,7 @@ A class to communicate with Bark server
 
 #### Defined in
 
-[src/lib/BarkClient.ts:13](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3869945/src/lib/BarkClient.ts#L13)
+[src/lib/BarkClient.ts:13](https://github.com/HoshinoRei/typescript-bark-sdk/blob/350e738/src/lib/BarkClient.ts#L13)
 
 ## Methods
 
@@ -59,7 +59,7 @@ nothing if message is sent successfully
 
 #### Defined in
 
-[src/lib/BarkClient.ts:24](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3869945/src/lib/BarkClient.ts#L24)
+[src/lib/BarkClient.ts:24](https://github.com/HoshinoRei/typescript-bark-sdk/blob/350e738/src/lib/BarkClient.ts#L24)
 
 ___
 
@@ -83,4 +83,4 @@ An error producing function used by push function
 
 #### Defined in
 
-[src/lib/BarkClient.ts:37](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3869945/src/lib/BarkClient.ts#L37)
+[src/lib/BarkClient.ts:37](https://github.com/HoshinoRei/typescript-bark-sdk/blob/350e738/src/lib/BarkClient.ts#L37)
