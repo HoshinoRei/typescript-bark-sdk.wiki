@@ -16,25 +16,25 @@ A SDK for Bark written in TypeScript.
 ##### pnpm
 
 ```shell
-pnpm add bark-sdk
+pnpm add @hoshinorei/bark-sdk
 ```
 
 ##### Yarn
 
 ```shell
-yarn add bark-sdk
+yarn add @hoshinorei/bark-sdk
 ```
 
 ##### npm
 
 ```shell
-npm i bark-sdk
+npm i @hoshinorei/bark-sdk
 ```
 
 #### Push a simple message
 
 ```ts
-import BarkClient from "bark-sdk"
+import BarkClient from "@hoshinorei/bark-sdk"
 import BarkMessageBuilder from "./BarkMessageBuilder";
 
 const barkClient = new BarkClient("<your_bark_server_url>");
