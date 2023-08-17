@@ -20,7 +20,7 @@ The types of Bark response error
 
 #### Defined in
 
-[src/model/enumeration/BarkResponseErrorType.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/0bfaa9f/src/model/enumeration/BarkResponseErrorType.ts#L5)
+[src/model/enumeration/BarkResponseErrorType.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8dd8fc9/src/model/enumeration/BarkResponseErrorType.ts#L5)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[src/model/enumeration/BarkResponseErrorType.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/0bfaa9f/src/model/enumeration/BarkResponseErrorType.ts#L6)
+[src/model/enumeration/BarkResponseErrorType.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8dd8fc9/src/model/enumeration/BarkResponseErrorType.ts#L6)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[src/model/enumeration/BarkResponseErrorType.ts:7](https://github.com/HoshinoRei/typescript-bark-sdk/blob/0bfaa9f/src/model/enumeration/BarkResponseErrorType.ts#L7)
+[src/model/enumeration/BarkResponseErrorType.ts:7](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8dd8fc9/src/model/enumeration/BarkResponseErrorType.ts#L7)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[src/model/enumeration/BarkResponseErrorType.ts:8](https://github.com/HoshinoRei/typescript-bark-sdk/blob/0bfaa9f/src/model/enumeration/BarkResponseErrorType.ts#L8)
+[src/model/enumeration/BarkResponseErrorType.ts:8](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8dd8fc9/src/model/enumeration/BarkResponseErrorType.ts#L8)
 
 ___
 
@@ -60,4 +60,4 @@ ___
 
 #### Defined in
 
-[src/model/enumeration/BarkResponseErrorType.ts:9](https://github.com/HoshinoRei/typescript-bark-sdk/blob/0bfaa9f/src/model/enumeration/BarkResponseErrorType.ts#L9)
+[src/model/enumeration/BarkResponseErrorType.ts:9](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8dd8fc9/src/model/enumeration/BarkResponseErrorType.ts#L9)

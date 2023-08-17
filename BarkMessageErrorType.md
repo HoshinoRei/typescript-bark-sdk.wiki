@@ -16,4 +16,4 @@ The type of Bark message error
 
 #### Defined in
 
-[src/model/enumeration/BarkMessageErrorType.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/0bfaa9f/src/model/enumeration/BarkMessageErrorType.ts#L5)
+[src/model/enumeration/BarkMessageErrorType.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8dd8fc9/src/model/enumeration/BarkMessageErrorType.ts#L5)
