@@ -20,7 +20,7 @@ code
 
 #### Defined in
 
-[src/model/response/BarkResponse.ts:8](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6a4eabe/src/model/response/BarkResponse.ts#L8)
+[src/model/response/BarkResponse.ts:8](https://github.com/HoshinoRei/typescript-bark-sdk/blob/4637526/src/model/response/BarkResponse.ts#L8)
 
 ___
 
@@ -32,7 +32,7 @@ message
 
 #### Defined in
 
-[src/model/response/BarkResponse.ts:9](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6a4eabe/src/model/response/BarkResponse.ts#L9)
+[src/model/response/BarkResponse.ts:9](https://github.com/HoshinoRei/typescript-bark-sdk/blob/4637526/src/model/response/BarkResponse.ts#L9)
 
 ___
 
@@ -44,4 +44,4 @@ The timestamp of the Bark server when it responds
 
 #### Defined in
 
-[src/model/response/BarkResponse.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6a4eabe/src/model/response/BarkResponse.ts#L10)
+[src/model/response/BarkResponse.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/4637526/src/model/response/BarkResponse.ts#L10)

@@ -34,21 +34,20 @@ npm i @hoshinorei/bark-sdk
 #### Push a simple message
 
 ```ts
-import BarkClient from "@hoshinorei/bark-sdk"
-import BarkMessageBuilder from "./BarkMessageBuilder";
+import { BarkClient, BarkMessageBuilder } from "@hoshinorei/bark-sdk";
 
 const barkClient = new BarkClient("<your_bark_server_url>");
 
-await barkClient.push(
+barkClient.push(
   new BarkMessageBuilder()
     .body("<your_body>")
     .deviceKey("<your_device_key>")
     .title("<your_title>")
     .build()
-)
+);
 ```
 
-For More usage, please read [wiki](https://github.com/HoshinoRei/typescript-bark-sdk/wiki)
+For More usage, please read [wiki](https://github.com/HoshinoRei/typescript-bark-sdk/wiki).
 
 ## License
 
