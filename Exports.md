@@ -4,6 +4,8 @@
 
 ### Enumerations
 
+- [BarkEncryptedPushAlgorithm](../wiki/BarkEncryptedPushAlgorithm)
+- [BarkEncryptionErrorType](../wiki/BarkEncryptionErrorType)
 - [BarkMessageErrorType](../wiki/BarkMessageErrorType)
 - [BarkMessageLevel](../wiki/BarkMessageLevel)
 - [BarkMessageSound](../wiki/BarkMessageSound)
@@ -12,6 +14,7 @@
 ### Classes
 
 - [BarkClient](../wiki/BarkClient)
+- [BarkEncryptionError](../wiki/BarkEncryptionError)
 - [BarkMessageBuilder](../wiki/BarkMessageBuilder)
 - [BarkMessageError](../wiki/BarkMessageError)
 - [BarkResponseError](../wiki/BarkResponseError)

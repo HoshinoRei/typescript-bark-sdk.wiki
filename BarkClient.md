@@ -10,7 +10,10 @@ A class to communicate with Bark server
 
 ### Methods
 
+- [checkIv](../wiki/BarkClient#checkiv)
+- [checkKey](../wiki/BarkClient#checkkey)
 - [push](../wiki/BarkClient#push)
+- [pushEncrypted](../wiki/BarkClient#pushencrypted)
 - [pushErrorProducer](../wiki/BarkClient#pusherrorproducer)
 
 ## Constructors
@@ -27,9 +30,62 @@ A class to communicate with Bark server
 
 #### Defined in
 
-[src/lib/BarkClient.ts:13](https://github.com/HoshinoRei/typescript-bark-sdk/blob/4dc70d5/src/lib/BarkClient.ts#L13)
+[src/lib/BarkClient.ts:17](https://github.com/HoshinoRei/typescript-bark-sdk/blob/0150bb5/src/lib/BarkClient.ts#L17)
 
 ## Methods
+
+### checkIv
+
+▸ `Protected` **checkIv**(`iv`): `void`
+
+Check if iv is legal when using encrypted push
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `iv` | `string` | iv |
+
+#### Returns
+
+`void`
+
+**`Throws`**
+
+[BarkEncryptionError](../wiki/BarkEncryptionError) when iv is illegal
+
+#### Defined in
+
+[src/lib/BarkClient.ts:129](https://github.com/HoshinoRei/typescript-bark-sdk/blob/0150bb5/src/lib/BarkClient.ts#L129)
+
+___
+
+### checkKey
+
+▸ `Protected` **checkKey**(`algorithm`, `key`): `void`
+
+Check if key is legal when using encrypted push
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `algorithm` | [`BarkEncryptedPushAlgorithm`](../wiki/BarkEncryptedPushAlgorithm) | which algorithm to use |
+| `key` | `string` | key |
+
+#### Returns
+
+`void`
+
+**`Throws`**
+
+[BarkEncryptionError](../wiki/BarkEncryptionError) when key is illegal
+
+#### Defined in
+
+[src/lib/BarkClient.ts:89](https://github.com/HoshinoRei/typescript-bark-sdk/blob/0150bb5/src/lib/BarkClient.ts#L89)
+
+___
 
 ### push
 
@@ -59,7 +115,45 @@ nothing if message is sent successfully
 
 #### Defined in
 
-[src/lib/BarkClient.ts:24](https://github.com/HoshinoRei/typescript-bark-sdk/blob/4dc70d5/src/lib/BarkClient.ts#L24)
+[src/lib/BarkClient.ts:28](https://github.com/HoshinoRei/typescript-bark-sdk/blob/0150bb5/src/lib/BarkClient.ts#L28)
+
+___
+
+### pushEncrypted
+
+▸ **pushEncrypted**(`devicekey`, `message`, `algorithm`, `key`, `iv`): `Promise`<`void`\>
+
+Push a message to Bark APP with encryption
+
+When using encrypted push, you do not need set device key in [BarkMessage](../wiki/BarkMessage)
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `devicekey` | `string` | device key |
+| `message` | [`BarkMessage`](../wiki/BarkMessage) | bark message, whose device key is unneeded |
+| `algorithm` | [`BarkEncryptedPushAlgorithm`](../wiki/BarkEncryptedPushAlgorithm) | which algorithm to use |
+| `key` | `string` | key |
+| `iv` | `string` | iv |
+
+#### Returns
+
+`Promise`<`void`\>
+
+nothing if message is sent successfully
+
+**`See`**
+
+[Encryption](https://bark.day.app/#/en-us/encryption)
+
+**`Throws`**
+
+[BarkResponseError](../wiki/BarkResponseError) if message is sent unsuccessfully
+
+#### Defined in
+
+[src/lib/BarkClient.ts:50](https://github.com/HoshinoRei/typescript-bark-sdk/blob/0150bb5/src/lib/BarkClient.ts#L50)
 
 ___
 
@@ -83,4 +177,4 @@ An error producing function used by push function
 
 #### Defined in
 
-[src/lib/BarkClient.ts:37](https://github.com/HoshinoRei/typescript-bark-sdk/blob/4dc70d5/src/lib/BarkClient.ts#L37)
+[src/lib/BarkClient.ts:143](https://github.com/HoshinoRei/typescript-bark-sdk/blob/0150bb5/src/lib/BarkClient.ts#L143)
