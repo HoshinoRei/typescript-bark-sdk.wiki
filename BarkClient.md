@@ -12,6 +12,8 @@ A class to communicate with Bark server
 
 - [checkIv](../wiki/BarkClient#checkiv)
 - [checkKey](../wiki/BarkClient#checkkey)
+- [health](../wiki/BarkClient#health)
+- [miscellaneousFunctionErrorProducer](../wiki/BarkClient#miscellaneousfunctionerrorproducer)
 - [push](../wiki/BarkClient#push)
 - [pushEncrypted](../wiki/BarkClient#pushencrypted)
 - [pushErrorProducer](../wiki/BarkClient#pusherrorproducer)
@@ -30,7 +32,7 @@ A class to communicate with Bark server
 
 #### Defined in
 
-[src/lib/BarkClient.ts:17](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d8c4de3/src/lib/BarkClient.ts#L17)
+[src/lib/BarkClient.ts:17](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/lib/BarkClient.ts#L17)
 
 ## Methods
 
@@ -56,7 +58,7 @@ Check if iv is legal when using encrypted push
 
 #### Defined in
 
-[src/lib/BarkClient.ts:129](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d8c4de3/src/lib/BarkClient.ts#L129)
+[src/lib/BarkClient.ts:169](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/lib/BarkClient.ts#L169)
 
 ___
 
@@ -83,7 +85,57 @@ Check if key is legal when using encrypted push
 
 #### Defined in
 
-[src/lib/BarkClient.ts:89](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d8c4de3/src/lib/BarkClient.ts#L89)
+[src/lib/BarkClient.ts:129](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/lib/BarkClient.ts#L129)
+
+___
+
+### health
+
+▸ **health**(): `Promise`<`void`\>
+
+Check if the Bark server is healthy
+
+#### Returns
+
+`Promise`<`void`\>
+
+nothing if the Bark server is healthy
+
+**`See`**
+
+[Healthz](https://github.com/Finb/bark-server/blob/master/docs/API_V2.md#healthz)
+
+**`Throws`**
+
+[BarkResponseError](../wiki/BarkResponseError) if the Bark server is unhealthy
+
+#### Defined in
+
+[src/lib/BarkClient.ts:27](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/lib/BarkClient.ts#L27)
+
+___
+
+### miscellaneousFunctionErrorProducer
+
+▸ `Protected` **miscellaneousFunctionErrorProducer**(`e`): [`BarkResponseError`](../wiki/BarkResponseError)
+
+An error producing function used by miscellaneous function
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `e` | `unknown` | error |
+
+#### Returns
+
+[`BarkResponseError`](../wiki/BarkResponseError)
+
+[BarkResponseError](../wiki/BarkResponseError)
+
+#### Defined in
+
+[src/lib/BarkClient.ts:102](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/lib/BarkClient.ts#L102)
 
 ___
 
@@ -115,7 +167,7 @@ nothing if message is sent successfully
 
 #### Defined in
 
-[src/lib/BarkClient.ts:28](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d8c4de3/src/lib/BarkClient.ts#L28)
+[src/lib/BarkClient.ts:42](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/lib/BarkClient.ts#L42)
 
 ___
 
@@ -153,7 +205,7 @@ nothing if message is sent successfully
 
 #### Defined in
 
-[src/lib/BarkClient.ts:50](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d8c4de3/src/lib/BarkClient.ts#L50)
+[src/lib/BarkClient.ts:64](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/lib/BarkClient.ts#L64)
 
 ___
 
@@ -177,4 +229,4 @@ An error producing function used by push function
 
 #### Defined in
 
-[src/lib/BarkClient.ts:143](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d8c4de3/src/lib/BarkClient.ts#L143)
+[src/lib/BarkClient.ts:183](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/lib/BarkClient.ts#L183)

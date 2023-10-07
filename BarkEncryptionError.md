@@ -48,7 +48,7 @@ Error.constructor
 
 #### Defined in
 
-[src/model/error/BarkEncryptionError.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d8c4de3/src/model/error/BarkEncryptionError.ts#L14)
+[src/model/error/BarkEncryptionError.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/model/error/BarkEncryptionError.ts#L14)
 
 ## Properties
 
@@ -58,7 +58,7 @@ Error.constructor
 
 #### Defined in
 
-[src/model/error/BarkEncryptionError.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d8c4de3/src/model/error/BarkEncryptionError.ts#L12)
+[src/model/error/BarkEncryptionError.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/model/error/BarkEncryptionError.ts#L12)
 
 ___
 
@@ -72,7 +72,7 @@ Error.message
 
 #### Defined in
 
-[src/model/error/BarkEncryptionError.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d8c4de3/src/model/error/BarkEncryptionError.ts#L11)
+[src/model/error/BarkEncryptionError.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/model/error/BarkEncryptionError.ts#L11)
 
 ___
 
@@ -110,7 +110,7 @@ ___
 
 #### Defined in
 
-[src/model/error/BarkEncryptionError.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d8c4de3/src/model/error/BarkEncryptionError.ts#L10)
+[src/model/error/BarkEncryptionError.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/model/error/BarkEncryptionError.ts#L10)
 
 ___
 
