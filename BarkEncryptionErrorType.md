@@ -17,7 +17,7 @@ The types of Bark encryption error
 
 #### Defined in
 
-[src/model/enumeration/BarkEncryptionErrorType.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/model/enumeration/BarkEncryptionErrorType.ts#L6)
+[src/model/enumeration/BarkEncryptionErrorType.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fa29e81/src/model/enumeration/BarkEncryptionErrorType.ts#L6)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[src/model/enumeration/BarkEncryptionErrorType.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/3620487/src/model/enumeration/BarkEncryptionErrorType.ts#L5)
+[src/model/enumeration/BarkEncryptionErrorType.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fa29e81/src/model/enumeration/BarkEncryptionErrorType.ts#L5)
