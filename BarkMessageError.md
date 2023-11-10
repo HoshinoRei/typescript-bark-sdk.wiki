@@ -32,7 +32,7 @@ Bark message error
 
 ### constructor
 
-• **new BarkMessageError**(`type`, `message`, `cause?`)
+• **new BarkMessageError**(`type`, `message`, `cause?`): [`BarkMessageError`](../wiki/BarkMessageError)
 
 #### Parameters
 
@@ -42,13 +42,17 @@ Bark message error
 | `message` | `string` |
 | `cause?` | `Error` |
 
+#### Returns
+
+[`BarkMessageError`](../wiki/BarkMessageError)
+
 #### Overrides
 
 Error.constructor
 
 #### Defined in
 
-[src/model/error/BarkMessageError.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d9e2418/src/model/error/BarkMessageError.ts#L14)
+[src/model/error/BarkMessageError.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/2ff2044/src/model/error/BarkMessageError.ts#L14)
 
 ## Properties
 
@@ -58,7 +62,7 @@ Error.constructor
 
 #### Defined in
 
-[src/model/error/BarkMessageError.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d9e2418/src/model/error/BarkMessageError.ts#L12)
+[src/model/error/BarkMessageError.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/2ff2044/src/model/error/BarkMessageError.ts#L12)
 
 ___
 
@@ -72,7 +76,7 @@ Error.message
 
 #### Defined in
 
-[src/model/error/BarkMessageError.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d9e2418/src/model/error/BarkMessageError.ts#L11)
+[src/model/error/BarkMessageError.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/2ff2044/src/model/error/BarkMessageError.ts#L11)
 
 ___
 
@@ -110,7 +114,7 @@ ___
 
 #### Defined in
 
-[src/model/error/BarkMessageError.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/d9e2418/src/model/error/BarkMessageError.ts#L10)
+[src/model/error/BarkMessageError.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/2ff2044/src/model/error/BarkMessageError.ts#L10)
 
 ___
 
@@ -165,7 +169,7 @@ node_modules/.pnpm/@types+node@20.4.10/node_modules/@types/node/globals.d.ts:13
 
 ### captureStackTrace
 
-▸ `Static` **captureStackTrace**(`targetObject`, `constructorOpt?`): `void`
+▸ **captureStackTrace**(`targetObject`, `constructorOpt?`): `void`
 
 Create .stack property on a target object
 

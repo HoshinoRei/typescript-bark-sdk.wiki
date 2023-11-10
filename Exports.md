@@ -21,5 +21,6 @@
 
 ### Interfaces
 
+- [BarkInfoResponse](../wiki/BarkInfoResponse)
 - [BarkMessage](../wiki/BarkMessage)
 - [BarkResponse](../wiki/BarkResponse)
