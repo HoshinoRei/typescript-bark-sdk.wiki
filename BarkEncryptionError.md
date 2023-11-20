@@ -52,7 +52,7 @@ Error.constructor
 
 #### Defined in
 
-[src/model/error/BarkEncryptionError.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/36538b4/src/model/error/BarkEncryptionError.ts#L14)
+[src/model/error/BarkEncryptionError.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6575bd5/src/model/error/BarkEncryptionError.ts#L14)
 
 ## Properties
 
@@ -62,7 +62,7 @@ Error.constructor
 
 #### Defined in
 
-[src/model/error/BarkEncryptionError.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/36538b4/src/model/error/BarkEncryptionError.ts#L12)
+[src/model/error/BarkEncryptionError.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6575bd5/src/model/error/BarkEncryptionError.ts#L12)
 
 ___
 
@@ -76,7 +76,7 @@ Error.message
 
 #### Defined in
 
-[src/model/error/BarkEncryptionError.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/36538b4/src/model/error/BarkEncryptionError.ts#L11)
+[src/model/error/BarkEncryptionError.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6575bd5/src/model/error/BarkEncryptionError.ts#L11)
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 #### Defined in
 
-[src/model/error/BarkEncryptionError.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/36538b4/src/model/error/BarkEncryptionError.ts#L10)
+[src/model/error/BarkEncryptionError.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6575bd5/src/model/error/BarkEncryptionError.ts#L10)
 
 ___
 
@@ -149,7 +149,7 @@ Error.prepareStackTrace
 
 #### Defined in
 
-node_modules/.pnpm/@types+node@20.4.10/node_modules/@types/node/globals.d.ts:11
+node_modules/.pnpm/@types+node@20.9.1/node_modules/@types/node/globals.d.ts:11
 
 ___
 
@@ -163,7 +163,7 @@ Error.stackTraceLimit
 
 #### Defined in
 
-node_modules/.pnpm/@types+node@20.4.10/node_modules/@types/node/globals.d.ts:13
+node_modules/.pnpm/@types+node@20.9.1/node_modules/@types/node/globals.d.ts:13
 
 ## Methods
 
@@ -190,4 +190,4 @@ Error.captureStackTrace
 
 #### Defined in
 
-node_modules/.pnpm/@types+node@20.4.10/node_modules/@types/node/globals.d.ts:4
+node_modules/.pnpm/@types+node@20.9.1/node_modules/@types/node/globals.d.ts:4
