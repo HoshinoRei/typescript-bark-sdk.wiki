@@ -41,7 +41,7 @@ A class to help build Bark message properly
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:16](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L16)
+[src/lib/BarkMessageBuilder.ts:16](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L16)
 
 ## Properties
 
@@ -53,7 +53,7 @@ The Bark message which will be built
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L14)
+[src/lib/BarkMessageBuilder.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L14)
 
 ## Methods
 
@@ -71,7 +71,7 @@ The builder
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:24](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L24)
+[src/lib/BarkMessageBuilder.ts:24](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L24)
 
 ___
 
@@ -95,7 +95,7 @@ The builder
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:34](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L34)
+[src/lib/BarkMessageBuilder.ts:34](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L34)
 
 ___
 
@@ -119,7 +119,7 @@ The builder
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:52](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L52)
+[src/lib/BarkMessageBuilder.ts:52](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L52)
 
 ___
 
@@ -137,7 +137,7 @@ Bark message
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:43](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L43)
+[src/lib/BarkMessageBuilder.ts:43](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L43)
 
 ___
 
@@ -161,7 +161,7 @@ The builder
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:62](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L62)
+[src/lib/BarkMessageBuilder.ts:62](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L62)
 
 ___
 
@@ -185,7 +185,7 @@ The builder
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:72](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L72)
+[src/lib/BarkMessageBuilder.ts:72](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L72)
 
 ___
 
@@ -209,7 +209,7 @@ The builder
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:82](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L82)
+[src/lib/BarkMessageBuilder.ts:82](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L82)
 
 ___
 
@@ -233,7 +233,7 @@ The builder
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:92](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L92)
+[src/lib/BarkMessageBuilder.ts:92](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L92)
 
 ___
 
@@ -261,7 +261,7 @@ The builder
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:103](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L103)
+[src/lib/BarkMessageBuilder.ts:103](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L103)
 
 ___
 
@@ -285,7 +285,7 @@ Bark message error
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:162](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L162)
+[src/lib/BarkMessageBuilder.ts:162](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L162)
 
 ___
 
@@ -309,7 +309,7 @@ The builder
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:117](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L117)
+[src/lib/BarkMessageBuilder.ts:117](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L117)
 
 ___
 
@@ -333,7 +333,7 @@ The builder
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:127](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L127)
+[src/lib/BarkMessageBuilder.ts:127](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L127)
 
 ___
 
@@ -357,7 +357,7 @@ The builder
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:137](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L137)
+[src/lib/BarkMessageBuilder.ts:137](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L137)
 
 ___
 
@@ -385,4 +385,4 @@ The builder
 
 #### Defined in
 
-[src/lib/BarkMessageBuilder.ts:148](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/lib/BarkMessageBuilder.ts#L148)
+[src/lib/BarkMessageBuilder.ts:148](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5320465/src/lib/BarkMessageBuilder.ts#L148)
