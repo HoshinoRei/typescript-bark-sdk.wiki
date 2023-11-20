@@ -22,7 +22,7 @@ The architecture of the Bark server
 
 #### Defined in
 
-[src/model/response/BarkInfoResponse.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/a6be984/src/model/response/BarkInfoResponse.ts#L10)
+[src/model/response/BarkInfoResponse.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/model/response/BarkInfoResponse.ts#L10)
 
 ___
 
@@ -34,7 +34,7 @@ The build time of the Bark server
 
 #### Defined in
 
-[src/model/response/BarkInfoResponse.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/a6be984/src/model/response/BarkInfoResponse.ts#L11)
+[src/model/response/BarkInfoResponse.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/model/response/BarkInfoResponse.ts#L11)
 
 ___
 
@@ -46,7 +46,7 @@ The hash of commit when Bark server is built
 
 #### Defined in
 
-[src/model/response/BarkInfoResponse.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/a6be984/src/model/response/BarkInfoResponse.ts#L12)
+[src/model/response/BarkInfoResponse.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/model/response/BarkInfoResponse.ts#L12)
 
 ___
 
@@ -58,7 +58,7 @@ The number of devices registered on the Bark server
 
 #### Defined in
 
-[src/model/response/BarkInfoResponse.ts:13](https://github.com/HoshinoRei/typescript-bark-sdk/blob/a6be984/src/model/response/BarkInfoResponse.ts#L13)
+[src/model/response/BarkInfoResponse.ts:13](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/model/response/BarkInfoResponse.ts#L13)
 
 ___
 
@@ -70,4 +70,4 @@ The version of the Bark server
 
 #### Defined in
 
-[src/model/response/BarkInfoResponse.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/a6be984/src/model/response/BarkInfoResponse.ts#L14)
+[src/model/response/BarkInfoResponse.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/5c6dd66/src/model/response/BarkInfoResponse.ts#L14)
