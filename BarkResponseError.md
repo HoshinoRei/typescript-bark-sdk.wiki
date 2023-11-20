@@ -52,7 +52,7 @@ Error.constructor
 
 #### Defined in
 
-[src/model/error/BarkResponseError.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8fcd770/src/model/error/BarkResponseError.ts#L14)
+[src/model/error/BarkResponseError.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/a6be984/src/model/error/BarkResponseError.ts#L14)
 
 ## Properties
 
@@ -62,7 +62,7 @@ Error.constructor
 
 #### Defined in
 
-[src/model/error/BarkResponseError.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8fcd770/src/model/error/BarkResponseError.ts#L12)
+[src/model/error/BarkResponseError.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/a6be984/src/model/error/BarkResponseError.ts#L12)
 
 ___
 
@@ -76,7 +76,7 @@ Error.message
 
 #### Defined in
 
-[src/model/error/BarkResponseError.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8fcd770/src/model/error/BarkResponseError.ts#L11)
+[src/model/error/BarkResponseError.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/a6be984/src/model/error/BarkResponseError.ts#L11)
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 #### Defined in
 
-[src/model/error/BarkResponseError.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/8fcd770/src/model/error/BarkResponseError.ts#L10)
+[src/model/error/BarkResponseError.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/a6be984/src/model/error/BarkResponseError.ts#L10)
 
 ___
 
