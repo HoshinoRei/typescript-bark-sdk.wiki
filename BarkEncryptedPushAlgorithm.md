@@ -21,7 +21,7 @@ The algorithms of Bark encrypted push
 
 #### Defined in
 
-[src/model/enumeration/BarkEncryptedPushAlgorithm.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/model/enumeration/BarkEncryptedPushAlgorithm.ts#L5)
+[src/model/enumeration/BarkEncryptedPushAlgorithm.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/model/enumeration/BarkEncryptedPushAlgorithm.ts#L5)
 
 ___
 
@@ -31,7 +31,7 @@ ___
 
 #### Defined in
 
-[src/model/enumeration/BarkEncryptedPushAlgorithm.ts:8](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/model/enumeration/BarkEncryptedPushAlgorithm.ts#L8)
+[src/model/enumeration/BarkEncryptedPushAlgorithm.ts:8](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/model/enumeration/BarkEncryptedPushAlgorithm.ts#L8)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[src/model/enumeration/BarkEncryptedPushAlgorithm.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/model/enumeration/BarkEncryptedPushAlgorithm.ts#L6)
+[src/model/enumeration/BarkEncryptedPushAlgorithm.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/model/enumeration/BarkEncryptedPushAlgorithm.ts#L6)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[src/model/enumeration/BarkEncryptedPushAlgorithm.ts:9](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/model/enumeration/BarkEncryptedPushAlgorithm.ts#L9)
+[src/model/enumeration/BarkEncryptedPushAlgorithm.ts:9](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/model/enumeration/BarkEncryptedPushAlgorithm.ts#L9)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[src/model/enumeration/BarkEncryptedPushAlgorithm.ts:7](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/model/enumeration/BarkEncryptedPushAlgorithm.ts#L7)
+[src/model/enumeration/BarkEncryptedPushAlgorithm.ts:7](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/model/enumeration/BarkEncryptedPushAlgorithm.ts#L7)
 
 ___
 
@@ -71,4 +71,4 @@ ___
 
 #### Defined in
 
-[src/model/enumeration/BarkEncryptedPushAlgorithm.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/model/enumeration/BarkEncryptedPushAlgorithm.ts#L10)
+[src/model/enumeration/BarkEncryptedPushAlgorithm.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/model/enumeration/BarkEncryptedPushAlgorithm.ts#L10)

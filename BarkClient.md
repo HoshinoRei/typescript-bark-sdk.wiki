@@ -12,6 +12,7 @@ A class to communicate with Bark server
 
 - [checkIv](../wiki/BarkClient#checkiv)
 - [checkKey](../wiki/BarkClient#checkkey)
+- [cryptoJsModeAndKeySizeProducer](../wiki/BarkClient#cryptojsmodeandkeysizeproducer)
 - [health](../wiki/BarkClient#health)
 - [info](../wiki/BarkClient#info)
 - [miscellaneousFunctionErrorProducer](../wiki/BarkClient#miscellaneousfunctionerrorproducer)
@@ -38,7 +39,7 @@ A class to communicate with Bark server
 
 #### Defined in
 
-[src/lib/BarkClient.ts:18](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/lib/BarkClient.ts#L18)
+[src/lib/BarkClient.ts:20](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/lib/BarkClient.ts#L20)
 
 ## Methods
 
@@ -64,7 +65,7 @@ Check if iv is legal when using encrypted push
 
 #### Defined in
 
-[src/lib/BarkClient.ts:214](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/lib/BarkClient.ts#L214)
+[src/lib/BarkClient.ts:267](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/lib/BarkClient.ts#L267)
 
 ___
 
@@ -91,7 +92,40 @@ Check if key is legal when using encrypted push
 
 #### Defined in
 
-[src/lib/BarkClient.ts:174](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/lib/BarkClient.ts#L174)
+[src/lib/BarkClient.ts:227](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/lib/BarkClient.ts#L227)
+
+___
+
+### cryptoJsModeAndKeySizeProducer
+
+▸ **cryptoJsModeAndKeySizeProducer**(`algorithm`): `Object`
+
+Produces the CryptoJS mode and key size based on the provided algorithm.
+
+#### Parameters
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `algorithm` | [`BarkEncryptedPushAlgorithm`](../wiki/BarkEncryptedPushAlgorithm) | The BarkEncryptedPushAlgorithm to extract mode and key size from. |
+
+#### Returns
+
+`Object`
+
+An object containing the mode (CBC or ECB) and keySize (128, 192, or 256).
+
+| Name | Type |
+| :------ | :------ |
+| `keySize` | `number` |
+| `mode` | `BlockCipherMode` |
+
+**`Throws`**
+
+if the algorithm does not have a valid key size or CryptoJS mode.
+
+#### Defined in
+
+[src/lib/BarkClient.ts:156](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/lib/BarkClient.ts#L156)
 
 ___
 
@@ -117,7 +151,7 @@ nothing if the Bark server is healthy
 
 #### Defined in
 
-[src/lib/BarkClient.ts:28](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/lib/BarkClient.ts#L28)
+[src/lib/BarkClient.ts:30](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/lib/BarkClient.ts#L30)
 
 ___
 
@@ -143,7 +177,7 @@ Get info of Bark server
 
 #### Defined in
 
-[src/lib/BarkClient.ts:42](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/lib/BarkClient.ts#L42)
+[src/lib/BarkClient.ts:44](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/lib/BarkClient.ts#L44)
 
 ___
 
@@ -167,7 +201,7 @@ An error producing function used by miscellaneous function
 
 #### Defined in
 
-[src/lib/BarkClient.ts:147](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/lib/BarkClient.ts#L147)
+[src/lib/BarkClient.ts:200](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/lib/BarkClient.ts#L200)
 
 ___
 
@@ -193,7 +227,7 @@ nothing if the Bark server is running
 
 #### Defined in
 
-[src/lib/BarkClient.ts:72](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/lib/BarkClient.ts#L72)
+[src/lib/BarkClient.ts:74](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/lib/BarkClient.ts#L74)
 
 ___
 
@@ -225,7 +259,7 @@ nothing if message is sent successfully
 
 #### Defined in
 
-[src/lib/BarkClient.ts:87](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/lib/BarkClient.ts#L87)
+[src/lib/BarkClient.ts:89](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/lib/BarkClient.ts#L89)
 
 ___
 
@@ -263,7 +297,7 @@ nothing if message is sent successfully
 
 #### Defined in
 
-[src/lib/BarkClient.ts:109](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/lib/BarkClient.ts#L109)
+[src/lib/BarkClient.ts:111](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/lib/BarkClient.ts#L111)
 
 ___
 
@@ -287,4 +321,4 @@ An error producing function used by push function
 
 #### Defined in
 
-[src/lib/BarkClient.ts:228](https://github.com/HoshinoRei/typescript-bark-sdk/blob/fe39a92/src/lib/BarkClient.ts#L228)
+[src/lib/BarkClient.ts:281](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/lib/BarkClient.ts#L281)
