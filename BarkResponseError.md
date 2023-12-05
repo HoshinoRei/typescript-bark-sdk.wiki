@@ -52,7 +52,7 @@ Error.constructor
 
 #### Defined in
 
-[src/model/error/BarkResponseError.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/model/error/BarkResponseError.ts#L14)
+[src/model/error/BarkResponseError.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/046992a/src/model/error/BarkResponseError.ts#L14)
 
 ## Properties
 
@@ -62,7 +62,7 @@ Error.constructor
 
 #### Defined in
 
-[src/model/error/BarkResponseError.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/model/error/BarkResponseError.ts#L12)
+[src/model/error/BarkResponseError.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/046992a/src/model/error/BarkResponseError.ts#L12)
 
 ___
 
@@ -76,7 +76,7 @@ Error.message
 
 #### Defined in
 
-[src/model/error/BarkResponseError.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/model/error/BarkResponseError.ts#L11)
+[src/model/error/BarkResponseError.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/046992a/src/model/error/BarkResponseError.ts#L11)
 
 ___
 
@@ -90,7 +90,7 @@ Error.name
 
 #### Defined in
 
-node_modules/.pnpm/typescript@5.2.2/node_modules/typescript/lib/lib.es5.d.ts:1067
+node_modules/.pnpm/typescript@5.3.2/node_modules/typescript/lib/lib.es5.d.ts:1075
 
 ___
 
@@ -104,7 +104,7 @@ Error.stack
 
 #### Defined in
 
-node_modules/.pnpm/typescript@5.2.2/node_modules/typescript/lib/lib.es5.d.ts:1069
+node_modules/.pnpm/typescript@5.3.2/node_modules/typescript/lib/lib.es5.d.ts:1077
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 #### Defined in
 
-[src/model/error/BarkResponseError.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/61fdf9f/src/model/error/BarkResponseError.ts#L10)
+[src/model/error/BarkResponseError.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/046992a/src/model/error/BarkResponseError.ts#L10)
 
 ___
 
@@ -149,7 +149,7 @@ Error.prepareStackTrace
 
 #### Defined in
 
-node_modules/.pnpm/@types+node@20.9.2/node_modules/@types/node/globals.d.ts:11
+node_modules/.pnpm/@types+node@20.10.3/node_modules/@types/node/globals.d.ts:28
 
 ___
 
@@ -163,7 +163,7 @@ Error.stackTraceLimit
 
 #### Defined in
 
-node_modules/.pnpm/@types+node@20.9.2/node_modules/@types/node/globals.d.ts:13
+node_modules/.pnpm/@types+node@20.10.3/node_modules/@types/node/globals.d.ts:30
 
 ## Methods
 
@@ -190,4 +190,4 @@ Error.captureStackTrace
 
 #### Defined in
 
-node_modules/.pnpm/@types+node@20.9.2/node_modules/@types/node/globals.d.ts:4
+node_modules/.pnpm/@types+node@20.10.3/node_modules/@types/node/globals.d.ts:21
