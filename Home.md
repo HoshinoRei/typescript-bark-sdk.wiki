@@ -6,12 +6,12 @@ An SDK for [Bark](https://github.com/Finb/Bark) written in TypeScript.
 
 ### Features
 
-- Using Bark V2 API
-- Encrypted push
-- Working in the browser and Node.js
-- Check if the Bark server is healthy
-- Check if the Bark server is running
-- Get Bark server information
+*   Using Bark V2 API
+*   Encrypted push
+*   Working in the browser and Node.js
+*   Check if the Bark server is healthy
+*   Check if the Bark server is running
+*   Get Bark server information
 
 ### Getting started
 
@@ -77,4 +77,4 @@ For More usage, please read [wiki](https://github.com/HoshinoRei/typescript-bark
 
 ## License
 
-[MIT](LICENSE)
+[MIT](../wiki/_media/LICENSE)
