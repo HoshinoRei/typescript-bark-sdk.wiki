@@ -2,7 +2,7 @@
 
 # Interface: BarkMessage
 
-Defined in: [src/model/request/BarkMessage.ts:19](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/request/BarkMessage.ts#L19)
+Defined in: [src/model/request/BarkMessage.ts:19](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/request/BarkMessage.ts#L19)
 
 Bark message
 
@@ -12,7 +12,7 @@ Bark message
 
 > `optional` **badge?**: `number`
 
-Defined in: [src/model/request/BarkMessage.ts:20](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/request/BarkMessage.ts#L20)
+Defined in: [src/model/request/BarkMessage.ts:20](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/request/BarkMessage.ts#L20)
 
 badge
 
@@ -22,7 +22,7 @@ badge
 
 > `optional` **body?**: `string`
 
-Defined in: [src/model/request/BarkMessage.ts:21](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/request/BarkMessage.ts#L21)
+Defined in: [src/model/request/BarkMessage.ts:21](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/request/BarkMessage.ts#L21)
 
 body
 
@@ -32,7 +32,7 @@ body
 
 > `optional` **category?**: `string`
 
-Defined in: [src/model/request/BarkMessage.ts:22](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/request/BarkMessage.ts#L22)
+Defined in: [src/model/request/BarkMessage.ts:22](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/request/BarkMessage.ts#L22)
 
 category
 
@@ -42,7 +42,7 @@ category
 
 > `optional` **copy?**: `string`
 
-Defined in: [src/model/request/BarkMessage.ts:23](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/request/BarkMessage.ts#L23)
+Defined in: [src/model/request/BarkMessage.ts:23](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/request/BarkMessage.ts#L23)
 
 copy
 
@@ -52,7 +52,7 @@ copy
 
 > `optional` **device\_key?**: `string`
 
-Defined in: [src/model/request/BarkMessage.ts:24](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/request/BarkMessage.ts#L24)
+Defined in: [src/model/request/BarkMessage.ts:24](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/request/BarkMessage.ts#L24)
 
 device key
 
@@ -62,7 +62,7 @@ device key
 
 > `optional` **group?**: `string`
 
-Defined in: [src/model/request/BarkMessage.ts:25](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/request/BarkMessage.ts#L25)
+Defined in: [src/model/request/BarkMessage.ts:25](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/request/BarkMessage.ts#L25)
 
 group
 
@@ -72,7 +72,7 @@ group
 
 > `optional` **icon?**: `string`
 
-Defined in: [src/model/request/BarkMessage.ts:26](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/request/BarkMessage.ts#L26)
+Defined in: [src/model/request/BarkMessage.ts:26](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/request/BarkMessage.ts#L26)
 
 icon
 
@@ -82,7 +82,7 @@ icon
 
 > `optional` **isArchive?**: `string`
 
-Defined in: [src/model/request/BarkMessage.ts:27](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/request/BarkMessage.ts#L27)
+Defined in: [src/model/request/BarkMessage.ts:27](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/request/BarkMessage.ts#L27)
 
 is message archived
 
@@ -92,7 +92,7 @@ is message archived
 
 > `optional` **level?**: [`BarkMessageLevel`](../wiki/Enumeration.BarkMessageLevel)
 
-Defined in: [src/model/request/BarkMessage.ts:28](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/request/BarkMessage.ts#L28)
+Defined in: [src/model/request/BarkMessage.ts:28](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/request/BarkMessage.ts#L28)
 
 level
 
@@ -102,7 +102,7 @@ level
 
 > `optional` **sound?**: [`BarkMessageSound`](../wiki/Enumeration.BarkMessageSound)
 
-Defined in: [src/model/request/BarkMessage.ts:29](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/request/BarkMessage.ts#L29)
+Defined in: [src/model/request/BarkMessage.ts:29](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/request/BarkMessage.ts#L29)
 
 sound
 
@@ -112,7 +112,7 @@ sound
 
 > `optional` **title?**: `string`
 
-Defined in: [src/model/request/BarkMessage.ts:30](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/request/BarkMessage.ts#L30)
+Defined in: [src/model/request/BarkMessage.ts:30](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/request/BarkMessage.ts#L30)
 
 title
 
@@ -122,6 +122,6 @@ title
 
 > `optional` **url?**: `string`
 
-Defined in: [src/model/request/BarkMessage.ts:31](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/request/BarkMessage.ts#L31)
+Defined in: [src/model/request/BarkMessage.ts:31](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/request/BarkMessage.ts#L31)
 
 URL

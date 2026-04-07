@@ -2,7 +2,7 @@
 
 # Class: BarkClient
 
-Defined in: [src/lib/BarkClient.ts:19](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkClient.ts#L19)
+Defined in: [src/lib/BarkClient.ts:19](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkClient.ts#L19)
 
 A class to communicate with Bark server
 
@@ -12,7 +12,7 @@ A class to communicate with Bark server
 
 > **new BarkClient**(`serverAddress?`): `BarkClient`
 
-Defined in: [src/lib/BarkClient.ts:20](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkClient.ts#L20)
+Defined in: [src/lib/BarkClient.ts:20](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkClient.ts#L20)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [src/lib/BarkClient.ts:20](https://github.com/HoshinoRei/typescript-
 
 > `protected` **checkIv**(`iv`): `void`
 
-Defined in: [src/lib/BarkClient.ts:265](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkClient.ts#L265)
+Defined in: [src/lib/BarkClient.ts:265](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkClient.ts#L265)
 
 Check if iv is legal when using encrypted push
 
@@ -56,7 +56,7 @@ iv
 
 > `protected` **checkKey**(`algorithm`, `key`): `void`
 
-Defined in: [src/lib/BarkClient.ts:225](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkClient.ts#L225)
+Defined in: [src/lib/BarkClient.ts:225](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkClient.ts#L225)
 
 Check if key is legal when using encrypted push
 
@@ -88,7 +88,7 @@ key
 
 > `protected` **cryptoJsModeAndKeySizeProducer**(`algorithm`): `object`
 
-Defined in: [src/lib/BarkClient.ts:156](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkClient.ts#L156)
+Defined in: [src/lib/BarkClient.ts:156](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkClient.ts#L156)
 
 Produces the CryptoJS mode and key size based on the provided algorithm.
 
@@ -124,7 +124,7 @@ if the algorithm does not have a valid key size or CryptoJS mode.
 
 > **health**(): `Promise`<`void`>
 
-Defined in: [src/lib/BarkClient.ts:30](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkClient.ts#L30)
+Defined in: [src/lib/BarkClient.ts:30](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkClient.ts#L30)
 
 Check if the Bark server is healthy
 
@@ -148,7 +148,7 @@ nothing if the Bark server is healthy
 
 > **info**(): `Promise`<[`BarkInfoResponse`](../wiki/Interface.BarkInfoResponse)>
 
-Defined in: [src/lib/BarkClient.ts:44](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkClient.ts#L44)
+Defined in: [src/lib/BarkClient.ts:44](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkClient.ts#L44)
 
 Get info of Bark server
 
@@ -172,7 +172,7 @@ Get info of Bark server
 
 > `protected` **miscellaneousFunctionErrorProducer**(`e`): [`BarkResponseError`](../wiki/Class.BarkResponseError)
 
-Defined in: [src/lib/BarkClient.ts:198](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkClient.ts#L198)
+Defined in: [src/lib/BarkClient.ts:198](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkClient.ts#L198)
 
 An error producing function used by miscellaneous function
 
@@ -196,7 +196,7 @@ error
 
 > **ping**(): `Promise`<`void`>
 
-Defined in: [src/lib/BarkClient.ts:74](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkClient.ts#L74)
+Defined in: [src/lib/BarkClient.ts:74](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkClient.ts#L74)
 
 Check if the Bark server is running
 
@@ -220,7 +220,7 @@ nothing if the Bark server is running
 
 > **push**(`message`): `Promise`<`void`>
 
-Defined in: [src/lib/BarkClient.ts:89](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkClient.ts#L89)
+Defined in: [src/lib/BarkClient.ts:89](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkClient.ts#L89)
 
 Push a message to Bark APP
 
@@ -252,7 +252,7 @@ nothing if message is sent successfully
 
 > **pushEncrypted**(`deviceKey`, `message`, `algorithm`, `key`, `iv`): `Promise`<`void`>
 
-Defined in: [src/lib/BarkClient.ts:111](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkClient.ts#L111)
+Defined in: [src/lib/BarkClient.ts:111](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkClient.ts#L111)
 
 Push a message to Bark APP with encryption
 
@@ -310,7 +310,7 @@ nothing if message is sent successfully
 
 > `protected` **pushErrorProducer**(`e`): [`BarkResponseError`](../wiki/Class.BarkResponseError)
 
-Defined in: [src/lib/BarkClient.ts:279](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkClient.ts#L279)
+Defined in: [src/lib/BarkClient.ts:279](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkClient.ts#L279)
 
 An error producing function used by push function
 

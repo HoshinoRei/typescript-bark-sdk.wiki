@@ -2,7 +2,7 @@
 
 # Enumeration: BarkMessageLevel
 
-Defined in: [src/model/enumeration/BarkMessageLevel.ts:4](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageLevel.ts#L4)
+Defined in: [src/model/enumeration/BarkMessageLevel.ts:4](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageLevel.ts#L4)
 
 The levels of Bark message
 
@@ -12,7 +12,7 @@ The levels of Bark message
 
 > **ACTIVE**: `"active"`
 
-Defined in: [src/model/enumeration/BarkMessageLevel.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageLevel.ts#L5)
+Defined in: [src/model/enumeration/BarkMessageLevel.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageLevel.ts#L5)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/model/enumeration/BarkMessageLevel.ts:5](https://github.com/Hos
 
 > **PASSIVE**: `"passive"`
 
-Defined in: [src/model/enumeration/BarkMessageLevel.ts:7](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageLevel.ts#L7)
+Defined in: [src/model/enumeration/BarkMessageLevel.ts:7](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageLevel.ts#L7)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [src/model/enumeration/BarkMessageLevel.ts:7](https://github.com/Hos
 
 > **TIME\_SENSITIVE**: `"timeSensitive"`
 
-Defined in: [src/model/enumeration/BarkMessageLevel.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageLevel.ts#L6)
+Defined in: [src/model/enumeration/BarkMessageLevel.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageLevel.ts#L6)

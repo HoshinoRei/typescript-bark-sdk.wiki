@@ -2,7 +2,7 @@
 
 # Enumeration: BarkMessageSound
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:4](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L4)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:4](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L4)
 
 The sounds of Bark message
 
@@ -12,7 +12,7 @@ The sounds of Bark message
 
 > **ALARM**: `"alarm"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L5)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L5)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:5](https://github.com/Hos
 
 > **ANTICIPATE**: `"anticipate"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L6)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L6)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:6](https://github.com/Hos
 
 > **BELL**: `"bell"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:7](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L7)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:7](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L7)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:7](https://github.com/Hos
 
 > **BIRDSONG**: `"birdsong"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:8](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L8)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:8](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L8)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:8](https://github.com/Hos
 
 > **BLOOM**: `"bloom"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:9](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L9)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:9](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L9)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:9](https://github.com/Hos
 
 > **CALYPSO**: `"calypso"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L10)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L10)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:10](https://github.com/Ho
 
 > **CHIME**: `"chime"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L11)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L11)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:11](https://github.com/Ho
 
 > **CHOO**: `"choo"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L12)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L12)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:12](https://github.com/Ho
 
 > **DESCENT**: `"descent"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:13](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L13)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:13](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L13)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:13](https://github.com/Ho
 
 > **ELECTRONIC**: `"electronic"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L14)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L14)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:14](https://github.com/Ho
 
 > **FANFARE**: `"fanfare"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:15](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L15)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:15](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L15)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:15](https://github.com/Ho
 
 > **GLASS**: `"glass"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:16](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L16)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:16](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L16)
 
 ***
 
@@ -108,7 +108,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:16](https://github.com/Ho
 
 > **GOTOSLEEP**: `"gotosleep"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:17](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L17)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:17](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L17)
 
 ***
 
@@ -116,7 +116,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:17](https://github.com/Ho
 
 > **HEALTHNOTIFICATION**: `"healthnotification"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:18](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L18)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:18](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L18)
 
 ***
 
@@ -124,7 +124,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:18](https://github.com/Ho
 
 > **HORN**: `"horn"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:19](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L19)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:19](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L19)
 
 ***
 
@@ -132,7 +132,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:19](https://github.com/Ho
 
 > **LADDER**: `"ladder"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:20](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L20)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:20](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L20)
 
 ***
 
@@ -140,7 +140,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:20](https://github.com/Ho
 
 > **MAILSENT**: `"mailsent"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:21](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L21)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:21](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L21)
 
 ***
 
@@ -148,7 +148,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:21](https://github.com/Ho
 
 > **MINUET**: `"minuet"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:22](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L22)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:22](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L22)
 
 ***
 
@@ -156,7 +156,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:22](https://github.com/Ho
 
 > **MULTIWAYINVITATION**: `"multiwayinvitation"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:23](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L23)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:23](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L23)
 
 ***
 
@@ -164,7 +164,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:23](https://github.com/Ho
 
 > **NEWMAIL**: `"newmail"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:24](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L24)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:24](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L24)
 
 ***
 
@@ -172,7 +172,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:24](https://github.com/Ho
 
 > **NEWSFLASH**: `"newsflash"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:25](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L25)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:25](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L25)
 
 ***
 
@@ -180,7 +180,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:25](https://github.com/Ho
 
 > **NOIR**: `"noir"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:26](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L26)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:26](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L26)
 
 ***
 
@@ -188,7 +188,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:26](https://github.com/Ho
 
 > **PAYMENTSUCCESS**: `"paymentsuccess"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:27](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L27)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:27](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L27)
 
 ***
 
@@ -196,7 +196,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:27](https://github.com/Ho
 
 > **SHAKE**: `"shake"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:28](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L28)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:28](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L28)
 
 ***
 
@@ -204,7 +204,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:28](https://github.com/Ho
 
 > **SHERWOODFOREST**: `"sherwoodforest"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:29](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L29)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:29](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L29)
 
 ***
 
@@ -212,7 +212,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:29](https://github.com/Ho
 
 > **SILENCE**: `"silence"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:30](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L30)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:30](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L30)
 
 ***
 
@@ -220,7 +220,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:30](https://github.com/Ho
 
 > **SPELL**: `"spell"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:31](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L31)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:31](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L31)
 
 ***
 
@@ -228,7 +228,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:31](https://github.com/Ho
 
 > **SUSPENSE**: `"suspense"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:32](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L32)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:32](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L32)
 
 ***
 
@@ -236,7 +236,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:32](https://github.com/Ho
 
 > **TELEGRAPH**: `"telegraph"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:33](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L33)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:33](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L33)
 
 ***
 
@@ -244,7 +244,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:33](https://github.com/Ho
 
 > **TIPTOES**: `"tiptoes"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:34](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L34)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:34](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L34)
 
 ***
 
@@ -252,7 +252,7 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:34](https://github.com/Ho
 
 > **TYPEWRITERS**: `"typewriters"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:35](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L35)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:35](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L35)
 
 ***
 
@@ -260,4 +260,4 @@ Defined in: [src/model/enumeration/BarkMessageSound.ts:35](https://github.com/Ho
 
 > **UPDATE**: `"update"`
 
-Defined in: [src/model/enumeration/BarkMessageSound.ts:36](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkMessageSound.ts#L36)
+Defined in: [src/model/enumeration/BarkMessageSound.ts:36](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkMessageSound.ts#L36)

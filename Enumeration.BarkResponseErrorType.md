@@ -2,7 +2,7 @@
 
 # Enumeration: BarkResponseErrorType
 
-Defined in: [src/model/enumeration/BarkResponseErrorType.ts:4](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkResponseErrorType.ts#L4)
+Defined in: [src/model/enumeration/BarkResponseErrorType.ts:4](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkResponseErrorType.ts#L4)
 
 The types of Bark response error
 
@@ -12,7 +12,7 @@ The types of Bark response error
 
 > **DEVICE\_KEY\_IS\_EMPTY**: `0`
 
-Defined in: [src/model/enumeration/BarkResponseErrorType.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkResponseErrorType.ts#L5)
+Defined in: [src/model/enumeration/BarkResponseErrorType.ts:5](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkResponseErrorType.ts#L5)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/model/enumeration/BarkResponseErrorType.ts:5](https://github.co
 
 > **FAILED\_TO\_GET\_DEVICE\_TOKEN**: `1`
 
-Defined in: [src/model/enumeration/BarkResponseErrorType.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkResponseErrorType.ts#L6)
+Defined in: [src/model/enumeration/BarkResponseErrorType.ts:6](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkResponseErrorType.ts#L6)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/model/enumeration/BarkResponseErrorType.ts:6](https://github.co
 
 > **PUSH\_FAILED**: `2`
 
-Defined in: [src/model/enumeration/BarkResponseErrorType.ts:7](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkResponseErrorType.ts#L7)
+Defined in: [src/model/enumeration/BarkResponseErrorType.ts:7](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkResponseErrorType.ts#L7)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/model/enumeration/BarkResponseErrorType.ts:7](https://github.co
 
 > **REQUEST\_BIND\_FAILED**: `3`
 
-Defined in: [src/model/enumeration/BarkResponseErrorType.ts:8](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkResponseErrorType.ts#L8)
+Defined in: [src/model/enumeration/BarkResponseErrorType.ts:8](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkResponseErrorType.ts#L8)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/model/enumeration/BarkResponseErrorType.ts:8](https://github.co
 
 > **SERVER\_HAS\_NOT\_RESPONSE**: `4`
 
-Defined in: [src/model/enumeration/BarkResponseErrorType.ts:9](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkResponseErrorType.ts#L9)
+Defined in: [src/model/enumeration/BarkResponseErrorType.ts:9](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkResponseErrorType.ts#L9)
 
 ***
 
@@ -52,4 +52,4 @@ Defined in: [src/model/enumeration/BarkResponseErrorType.ts:9](https://github.co
 
 > **UNKNOWN\_ERROR**: `5`
 
-Defined in: [src/model/enumeration/BarkResponseErrorType.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/enumeration/BarkResponseErrorType.ts#L10)
+Defined in: [src/model/enumeration/BarkResponseErrorType.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/enumeration/BarkResponseErrorType.ts#L10)

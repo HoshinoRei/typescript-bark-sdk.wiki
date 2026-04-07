@@ -2,7 +2,7 @@
 
 # Class: BarkMessageBuilder
 
-Defined in: [src/lib/BarkMessageBuilder.ts:13](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L13)
+Defined in: [src/lib/BarkMessageBuilder.ts:13](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L13)
 
 A class to help build Bark message properly
 
@@ -12,7 +12,7 @@ A class to help build Bark message properly
 
 > **new BarkMessageBuilder**(): `BarkMessageBuilder`
 
-Defined in: [src/lib/BarkMessageBuilder.ts:16](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L16)
+Defined in: [src/lib/BarkMessageBuilder.ts:16](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L16)
 
 #### Returns
 
@@ -24,7 +24,7 @@ Defined in: [src/lib/BarkMessageBuilder.ts:16](https://github.com/HoshinoRei/typ
 
 > `protected` **barkMessage**: [`BarkMessage`](../wiki/Interface.BarkMessage)
 
-Defined in: [src/lib/BarkMessageBuilder.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L14)
+Defined in: [src/lib/BarkMessageBuilder.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L14)
 
 The Bark message which will be built
 
@@ -34,7 +34,7 @@ The Bark message which will be built
 
 > **archive**(): `BarkMessageBuilder`
 
-Defined in: [src/lib/BarkMessageBuilder.ts:24](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L24)
+Defined in: [src/lib/BarkMessageBuilder.ts:24](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L24)
 
 Set the message as archived
 
@@ -50,7 +50,7 @@ The builder
 
 > **badge**(`badge`): `BarkMessageBuilder`
 
-Defined in: [src/lib/BarkMessageBuilder.ts:34](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L34)
+Defined in: [src/lib/BarkMessageBuilder.ts:34](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L34)
 
 Set the badge property of the message
 
@@ -72,7 +72,7 @@ The builder
 
 > **body**(`body`): `BarkMessageBuilder`
 
-Defined in: [src/lib/BarkMessageBuilder.ts:52](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L52)
+Defined in: [src/lib/BarkMessageBuilder.ts:52](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L52)
 
 Set the body property of the message
 
@@ -94,7 +94,7 @@ The builder
 
 > **build**(): [`BarkMessage`](../wiki/Interface.BarkMessage)
 
-Defined in: [src/lib/BarkMessageBuilder.ts:43](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L43)
+Defined in: [src/lib/BarkMessageBuilder.ts:43](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L43)
 
 When all the properties is set, use this function to build the message
 
@@ -110,7 +110,7 @@ Bark message
 
 > **category**(`category`): `BarkMessageBuilder`
 
-Defined in: [src/lib/BarkMessageBuilder.ts:62](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L62)
+Defined in: [src/lib/BarkMessageBuilder.ts:62](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L62)
 
 Set the category of the message
 
@@ -132,7 +132,7 @@ The builder
 
 > **copy**(`copy`): `BarkMessageBuilder`
 
-Defined in: [src/lib/BarkMessageBuilder.ts:72](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L72)
+Defined in: [src/lib/BarkMessageBuilder.ts:72](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L72)
 
 Set the copy property of the message
 
@@ -154,7 +154,7 @@ The builder
 
 > **deviceKey**(`deviceKey`): `BarkMessageBuilder`
 
-Defined in: [src/lib/BarkMessageBuilder.ts:82](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L82)
+Defined in: [src/lib/BarkMessageBuilder.ts:82](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L82)
 
 Set the device key property of the message
 
@@ -176,7 +176,7 @@ The builder
 
 > **group**(`group`): `BarkMessageBuilder`
 
-Defined in: [src/lib/BarkMessageBuilder.ts:92](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L92)
+Defined in: [src/lib/BarkMessageBuilder.ts:92](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L92)
 
 Set the group property of the message
 
@@ -198,7 +198,7 @@ The builder
 
 > **icon**(`icon`): `BarkMessageBuilder`
 
-Defined in: [src/lib/BarkMessageBuilder.ts:103](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L103)
+Defined in: [src/lib/BarkMessageBuilder.ts:103](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L103)
 
 Set the icon property of the message
 
@@ -224,7 +224,7 @@ The builder
 
 > `protected` **isNotUrlErrorProducer**(`argumentName`): [`BarkMessageError`](../wiki/Class.BarkMessageError)
 
-Defined in: [src/lib/BarkMessageBuilder.ts:162](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L162)
+Defined in: [src/lib/BarkMessageBuilder.ts:162](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L162)
 
 An error producing function
 
@@ -248,7 +248,7 @@ Bark message error
 
 > **level**(`level`): `BarkMessageBuilder`
 
-Defined in: [src/lib/BarkMessageBuilder.ts:117](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L117)
+Defined in: [src/lib/BarkMessageBuilder.ts:117](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L117)
 
 Set the level property of the message
 
@@ -270,7 +270,7 @@ The builder
 
 > **sound**(`sound`): `BarkMessageBuilder`
 
-Defined in: [src/lib/BarkMessageBuilder.ts:127](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L127)
+Defined in: [src/lib/BarkMessageBuilder.ts:127](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L127)
 
 Set the sound property of the message
 
@@ -292,7 +292,7 @@ The builder
 
 > **title**(`title`): `BarkMessageBuilder`
 
-Defined in: [src/lib/BarkMessageBuilder.ts:137](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L137)
+Defined in: [src/lib/BarkMessageBuilder.ts:137](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L137)
 
 Set the title property of the message
 
@@ -314,7 +314,7 @@ The builder
 
 > **url**(`url`): `BarkMessageBuilder`
 
-Defined in: [src/lib/BarkMessageBuilder.ts:148](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/lib/BarkMessageBuilder.ts#L148)
+Defined in: [src/lib/BarkMessageBuilder.ts:148](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/lib/BarkMessageBuilder.ts#L148)
 
 Set the URL property of the message
 

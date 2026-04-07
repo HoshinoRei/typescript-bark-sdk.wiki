@@ -2,7 +2,7 @@
 
 # Class: BarkResponseError
 
-Defined in: [src/model/error/BarkResponseError.ts:9](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/error/BarkResponseError.ts#L9)
+Defined in: [src/model/error/BarkResponseError.ts:9](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/error/BarkResponseError.ts#L9)
 
 Bark response error
 
@@ -16,7 +16,7 @@ Bark response error
 
 > **new BarkResponseError**(`type`, `message`, `cause?`): `BarkResponseError`
 
-Defined in: [src/model/error/BarkResponseError.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/error/BarkResponseError.ts#L14)
+Defined in: [src/model/error/BarkResponseError.ts:14](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/error/BarkResponseError.ts#L14)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/model/error/BarkResponseError.ts:14](https://github.com/Hoshino
 
 > `optional` **cause?**: `Error`
 
-Defined in: [src/model/error/BarkResponseError.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/error/BarkResponseError.ts#L12)
+Defined in: [src/model/error/BarkResponseError.ts:12](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/error/BarkResponseError.ts#L12)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/model/error/BarkResponseError.ts:12](https://github.com/Hoshino
 
 > **message**: `string`
 
-Defined in: [src/model/error/BarkResponseError.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/error/BarkResponseError.ts#L11)
+Defined in: [src/model/error/BarkResponseError.ts:11](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/error/BarkResponseError.ts#L11)
 
 #### Overrides
 
@@ -90,7 +90,7 @@ Defined in: node\_modules/.pnpm/typescript@5.9.3/node\_modules/typescript/lib/li
 
 > **type**: [`BarkResponseErrorType`](../wiki/Enumeration.BarkResponseErrorType)
 
-Defined in: [src/model/error/BarkResponseError.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/6d78f13717cfea8286cb418f3345fd8538a3a1a4/src/model/error/BarkResponseError.ts#L10)
+Defined in: [src/model/error/BarkResponseError.ts:10](https://github.com/HoshinoRei/typescript-bark-sdk/blob/f933aca93511c878b70f5f800891c2291953a06c/src/model/error/BarkResponseError.ts#L10)
 
 ***
 
